@@ -1,0 +1,9 @@
+exit: 0
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+✔ wrote brandrail.config.json (starter tokens — edit them or use --from-api)
+✔ framework: Plain HTML (detected; change with --framework)
+✔ wrote src/brandrail.tokens.css  (the Brand Kit as CSS variables, and @brandrail/kit themed from it — import it once at your app entry)
+
+Next: npx brandrail check

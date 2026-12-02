@@ -1,0 +1,7 @@
+exit: 0
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+✔ installed the pre-commit hook (.git/hooks/pre-commit)
+  Each commit now checks the staged lines; errors stop the commit, warnings don't.
+  Skip it once with git commit --no-verify. Remove it with brandrail hook uninstall.

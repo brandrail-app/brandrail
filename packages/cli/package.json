@@ -1,6 +1,6 @@
 {
   "name": "brandrail",
-  "version": "0.10.6",
+  "version": "0.11.0",
   "mcpName": "au.com.brandrail/brandrail",
   "description": "Keep AI-generated UI on-brand: an MCP server and CLI that give Claude Code, Cursor, Copilot and Codex your design system, and check code and live pages against it.",
   "keywords": [
@@ -49,14 +49,16 @@
     "LICENSE"
   ],
   "engines": {
-    "node": ">=18.18"
+    "node": ">=20"
   },
   "publishConfig": {
     "access": "public"
   },
   "scripts": {
-    "build": "esbuild src/index.ts --bundle --platform=node --target=node18 --format=esm --outfile=dist/brandrail.mjs --external:playwright --external:playwright-core --banner:js='#!/usr/bin/env node' && chmod +x dist/brandrail.mjs",
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/brandrail.mjs --external:playwright --external:playwright-core --banner:js='#!/usr/bin/env node' && chmod +x dist/brandrail.mjs",
     "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node --test test/*.test.ts",
     "prepublishOnly": "pnpm run build"
   },
   "devDependencies": {

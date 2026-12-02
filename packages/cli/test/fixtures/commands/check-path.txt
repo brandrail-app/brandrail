@@ -1,0 +1,35 @@
+exit: 0
+--- stdout ---
+{
+  "engineVersion": "<VERSION>",
+  "tokenVersion": "1.2.0",
+  "score": 94,
+  "counts": {
+    "error": 0,
+    "warning": 1,
+    "info": 0
+  },
+  "filesScanned": 1,
+  "linesScanned": 3,
+  "violations": [
+    {
+      "ruleId": "no-hardcoded-color",
+      "severity": "warning",
+      "file": "src/Card.tsx",
+      "line": 2,
+      "column": 37,
+      "message": "Hard-coded #ffffff matches the token color.canvas.default",
+      "suggestion": "Use var(--color-canvas-default) so it follows Brand Kit updates",
+      "snippet": "return <div style={{ background: \"#ffffff\" }}>Globex</div>;"
+    }
+  ],
+  "byRule": [
+    {
+      "ruleId": "no-hardcoded-color",
+      "count": 1
+    }
+  ],
+  "durationMs": "<MS>"
+}
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)

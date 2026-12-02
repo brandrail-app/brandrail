@@ -1,0 +1,15 @@
+exit: 0
+--- stdout ---
+Formats:
+  css            CSS variables: One variable per token, dark mode included
+  tailwind       Tailwind v4: @theme mapping onto the CSS variables
+  json           DTCG JSON: The W3C design tokens file
+  ios            iOS (SwiftUI): Color, spacing, radius and Font extensions; dark mode follows the system
+  compose        Android (Compose): Kotlin: colour schemes for light and dark, dp and sp scales, TextStyles
+  android-xml    Android (XML): colors.xml with a values-night copy, and dimens.xml
+  react-native   React Native: A typed module with light and dark colours and a useBrandColors hook
+  flutter        Flutter: A ThemeExtension for colours, plus spacing, radius and TextStyles
+
+Usage: brandrail export <format…> [--out <folder>] [--from-api]
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)

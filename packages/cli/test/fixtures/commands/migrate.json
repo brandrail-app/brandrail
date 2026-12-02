@@ -1,0 +1,28 @@
+{
+  "progress": 0,
+  "filesScanned": 2,
+  "filesClean": 0,
+  "score": 82,
+  "libraries": {},
+  "byRule": {
+    "no-hardcoded-color": 2
+  },
+  "files": [
+    {
+      "path": "src/Button.tsx",
+      "findings": 1,
+      "byRule": {
+        "no-hardcoded-color": 1
+      },
+      "libraries": []
+    },
+    {
+      "path": "src/Card.tsx",
+      "findings": 1,
+      "byRule": {
+        "no-hardcoded-color": 1
+      },
+      "libraries": []
+    }
+  ]
+}

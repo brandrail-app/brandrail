@@ -1,6 +1,6 @@
 import { parseColor, rgbToLab, toHex, type Lab } from "./color.ts";
 import { tokenDeprecations, type Deprecation } from "./governance.ts";
-import type { BrandrailConfig, ComponentEntry, DtcgDoc, Framework, RuleSetting } from "./types.ts";
+import type { BrandrailConfig, ComponentEntry, Framework, RuleSetting } from "./types.ts";
 
 export type TokenColor = { path: string; cssVar: string; hex: string; lab: Lab; alpha: number; /** Set on the extra entry for a dark-mode value. */ mode?: "dark" };
 

@@ -1,0 +1,41 @@
+=== json/tokens.json ===
+{
+  "color": {
+    "brand": {
+      "primary": {
+        "$type": "color",
+        "$value": "#0b5fff"
+      }
+    },
+    "fg": {
+      "default": {
+        "$type": "color",
+        "$value": "#1f2328"
+      }
+    },
+    "canvas": {
+      "default": {
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    }
+  },
+  "space": {
+    "unit": {
+      "$type": "dimension",
+      "$value": "8px"
+    }
+  }
+}
+
+=== tailwind/brandrail-theme.css ===
+/* Paste after the CSS variables export, in your main stylesheet */
+@theme inline {
+  --color-*: initial;
+  --spacing-*: initial;
+  --radius-*: initial;
+  --text-*: initial;
+  --color-brand-primary: var(--color-brand-primary);
+  --color-fg-default: var(--color-fg-default);
+  --color-canvas-default: var(--color-canvas-default);
+}

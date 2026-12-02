@@ -1,0 +1,13 @@
+exit: 0
+--- stdout ---
+Brand Kit: brandrail.config.json v1.2.0
+
+Design system migration  ░░░░░░░░░░░░░░░░░░░░ 0%  (0 of 2 UI files done · brand score 82)
+
+Next files (2 of 2 with work left)
+     1  src/Button.tsx  no-hardcoded-color 1
+     1  src/Card.tsx  no-hardcoded-color 1
+
+Migrate a batch with your AI tool, e.g. "migrate src/Button.tsx to the design system" — run `npx brandrail connect` first to add the migration skill.
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)

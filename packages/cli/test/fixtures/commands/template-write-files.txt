@@ -1,0 +1,43 @@
+=== list-page.css ===
+/* Page layout on the Brand Kit's spacing scale. Components style themselves. */
+.pg { color: var(--color-fg-default); background: var(--color-canvas-default); display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; max-width: 1200px; margin: 0 auto; padding: 32px 24px; }
+.pg-header { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.pg h1 { margin: 0; font-size: 24px; line-height: 1.25; }
+.pg-muted { margin: 0; }
+.pg-stat { margin: 0 0 8px; font-size: 30px; font-weight: 600; line-height: 1.2; }
+.pg-stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-content: start; }
+.pg-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.pg-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.pg-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+.pg-narrow { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; width: 100%; max-width: 640px; }
+.pg-center { min-height: 100dvh; display: grid; place-items: center; padding: 24px; }
+.pg-center .pg-narrow { max-width: 400px; }
+@media (max-width: 640px) { .pg { padding: 24px 16px; } .pg-header { flex-direction: column; } }
+
+=== list-page.html ===
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>List page</title>
+  <link rel="stylesheet" href="brandrail.tokens.css" />
+  <link rel="stylesheet" href="list-page.css" />
+</head>
+<body>
+  <main class="pg">
+    <header class="pg-header">
+      <div class="pg-stack">
+        <h1>Projects</h1>
+        <p class="pg-muted">Every project in your workspace.</p>
+      </div>
+      <!-- Create: no Button in your registry for Plain HTML. Ask find_component for "the page's one primary action", or build it with semantic HTML and the design tokens. -->
+    </header>
+    <div class="pg-row">
+      <!-- StatusFilter: no Tabs in your registry for Plain HTML. Ask find_component for "filters the table by status", or build it with semantic HTML and the design tokens. -->
+      <!-- OwnerFilter: no Combobox in your registry for Plain HTML. Ask find_component for "filters by owner; searchable for long lists", or build it with semantic HTML and the design tokens. -->
+    </div>
+    <!-- Results: no Table in your registry for Plain HTML. Ask find_component for "the records; sortable, with an empty state", or build it with semantic HTML and the design tokens. -->
+  </main>
+</body>
+</html>

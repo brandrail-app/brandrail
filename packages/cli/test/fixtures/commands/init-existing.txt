@@ -1,0 +1,17 @@
+exit: 0
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+brandrail.config.json already exists (use --force to overwrite). Updating rule files from it.
+✔ framework: Plain HTML (detected; change with --framework)
+✔ wrote brandrail.tokens.css  (the Brand Kit as CSS variables, and @brandrail/kit themed from it — import it once at your app entry)
+✔ updated AGENTS.md  (Codex, Jules, Amp, Cursor and other agents)
+✔ updated CLAUDE.md  (Claude Code)
+✔ updated .cursor/rules/brandrail.mdc  (Cursor)
+✔ updated .github/copilot-instructions.md  (GitHub Copilot)
+✔ updated .windsurf/rules/brandrail.md  (Windsurf)
+✔ updated GEMINI.md  (Gemini CLI)
+✔ updated .claude/skills/brandrail-migrate/SKILL.md  (Claude Code skill: migrate to the design system)
+✔ updated .claude/agents/brandrail-migrator.md  (Claude Code agent: brandrail-migrator)
+
+Next: npx brandrail check

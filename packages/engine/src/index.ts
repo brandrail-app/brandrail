@@ -6,6 +6,7 @@ export { formatPretty, formatMarkdown, formatGithubAnnotations, COMMENT_MARKER }
 export { parseColor, contrastRatio, deltaE, rgbToLab, toHex } from "./color.ts";
 export { fileKind, makeIgnore } from "./source.ts";
 export { starterConfig } from "./defaults.ts";
+export { CONFIG_SCHEMA_URL, LEGACY_CONFIG_SCHEMA_URLS, configSchema } from "./config-schema.ts";
 export { starterFromFigmaDocument, type FigmaDocumentStarter } from "./figma-document.ts";
 export { generateInstructions, upsertSection, RULES_START, RULES_END } from "./instructions.ts";
 export { findComponents, findComponentByName, type ComponentMatch } from "./components.ts";

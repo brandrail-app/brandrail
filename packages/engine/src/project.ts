@@ -1,3 +1,4 @@
+import { CONFIG_SCHEMA_URL, LEGACY_CONFIG_SCHEMA_URLS } from "./config-schema.ts";
 import { generateInstructions, upsertSection } from "./instructions.ts";
 import { kitBridgeCss } from "./kit-bridge.ts";
 import { RULE_FILES } from "./mcp-config.ts";
@@ -15,8 +16,8 @@ const KIT = "@brandrail/kit";
 
 /** The published Brand Kit over the project's own config: local settings (rules, ignore, tokensCss, framework) stay. */
 export function mergeProjectConfig(prev: BrandrailConfig | undefined, kit: BrandrailConfig): BrandrailConfig {
-  if (!prev) return kit;
-  return {
+  if (!prev) return withCurrentSchemaUrl(kit);
+  return withCurrentSchemaUrl({
     ...prev,
     ...kit,
     rules: { ...prev.rules, ...kit.rules },
@@ -24,7 +25,16 @@ export function mergeProjectConfig(prev: BrandrailConfig | undefined, kit: Brand
     tokensCss: prev.tokensCss,
     framework: prev.framework ?? kit.framework,
     brandKitVersion: prev.brandKitVersion,
-  };
+  });
+}
+
+/**
+ * Moves exactly the legacy `$schema` URLs (a domain Brandrail doesn't own) to CONFIG_SCHEMA_URL. Any other `$schema` is the
+ * project's choice and is kept; a missing one stays missing.
+ */
+function withCurrentSchemaUrl(config: BrandrailConfig): BrandrailConfig {
+  const legacy: readonly string[] = LEGACY_CONFIG_SCHEMA_URLS;
+  return config.$schema !== undefined && legacy.includes(config.$schema) ? { ...config, $schema: CONFIG_SCHEMA_URL } : config;
 }
 
 /** Where the CSS variables go: the config's choice, else src/brandrail.tokens.css when there's a src folder. */

@@ -1,0 +1,12 @@
+exit: 0
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+✔ 2 tokens from acme-tokens.json (dtcg)
+  ✖ Secondary text on the page background is 1.7:1. Captions and help text need 4.5:1; darken color.brand.secondary.
+  ! No success colour (e.g. color.status.success). It's used for success notifications, checks and toggles, which fall back to the kit's own colour instead of your brand.
+  ! No warning colour (e.g. color.status.warning). It's used for warning notifications and states, which fall back to the kit's own colour instead of your brand.
+  ! No danger / error colour (e.g. color.status.danger). It's used for errors, destructive buttons and invalid fields, which fall back to the kit's own colour instead of your brand.
+✔ brandrail.config.json: 1 changed, 1 added, 0 removed
+
+Next: npx brandrail init (to refresh AI rule files), then npx brandrail check

@@ -1,0 +1,4 @@
+#!/bin/sh
+# >>> brandrail (npx brandrail hook uninstall to remove)
+npx --yes brandrail check --staged --strict || { echo ""; echo "Brandrail: fix the errors above (or commit with --no-verify to skip this once)."; exit 1; }
+# <<< brandrail

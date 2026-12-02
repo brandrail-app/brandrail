@@ -1,8 +1,9 @@
+import { CONFIG_SCHEMA_URL } from "./config-schema.ts";
 import type { BrandrailConfig } from "./types.ts";
 
 /** Starter config written by `brandrail init` when no Brand Kit is fetched from the API. */
 export const starterConfig: BrandrailConfig = {
-  $schema: "https://brandrail.dev/schema/config.json",
+  $schema: CONFIG_SCHEMA_URL,
   tokenVersion: "0.0.0-local",
   tokens: {
     color: {

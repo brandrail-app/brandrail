@@ -20,16 +20,19 @@ const base = {
   space: { md: { $type: "dimension", $value: "16px" } },
 };
 
+/** A DTCG token as the deprecation helpers write it back. */
+type TokenNode = { $deprecated?: string; $extensions: Record<string, unknown> };
+
 test("deprecations round-trip through the DTCG document", () => {
   const doc = applyTokenDeprecations(base, [{ path: "color.accent.default", replacement: "color.accent.emphasis", removeAfter: "2027-03-31", reason: "Too light on white." }]);
-  const node = (doc.color as any).accent.default;
+  const node = (doc.color as { accent: { default: TokenNode } }).accent.default;
   assert.equal(node.$deprecated, "Too light on white.");
   assert.deepEqual(node.$extensions["dev.brandrail"], { replacement: "color.accent.emphasis", removeAfter: "2027-03-31" });
   assert.deepEqual(tokenDeprecations(doc), [{ path: "color.accent.default", replacement: "color.accent.emphasis", removeAfter: "2027-03-31", reason: "Too light on white." }]);
   // Un-deprecating removes every trace, and the original isn't touched.
   const back = applyTokenDeprecations(doc, []);
   assert.deepEqual(back, base);
-  assert.equal((base.color.accent.default as any).$deprecated, undefined);
+  assert.equal((base.color.accent.default as Record<string, unknown>).$deprecated, undefined);
 });
 
 test("semantic version bump from the change", () => {

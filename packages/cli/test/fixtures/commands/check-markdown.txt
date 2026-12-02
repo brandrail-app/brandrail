@@ -1,0 +1,23 @@
+exit: 0
+--- stdout ---
+<!-- brandrail-report -->
+## 🟡 Brand score: **82**/100
+
+**1** errors · **1** warnings · **0** info — 2 files scanned against Brand Kit v1.2.0
+
+| Rule | Count |
+| --- | ---: |
+| Hard-coded colour `no-hardcoded-color` | 2 |
+
+<details><summary>Violations</summary>
+
+| | Location | Issue | Fix |
+| --- | --- | --- | --- |
+| 🔴 | `src/Button.tsx:2` | #123456 is not in the Brand Kit | Closest token is color.fg.default (#1f2328, ΔE 21.6): use var(--color-fg-default) |
+| 🟡 | `src/Card.tsx:2` | Hard-coded #ffffff matches the token color.canvas.default | Use var(--color-canvas-default) so it follows Brand Kit updates |
+
+</details>
+
+<sub>Brandrail engine <VERSION></sub>
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)

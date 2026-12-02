@@ -1,0 +1,27 @@
+{
+  "org": "Acme",
+  "tokenVersion": "1.2.0",
+  "tokens": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$type": "color",
+          "$value": "#123456"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#abcdef"
+        }
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Button",
+      "importPath": "@acme/ui",
+      "replaces": [
+        "button"
+      ]
+    }
+  ]
+}

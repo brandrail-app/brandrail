@@ -1,0 +1,5 @@
+exit: 2
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+brandrail: No brandrail.config.json found. Run `npx brandrail init` first, or run `npx brandrail connect` to use your published Brand Kit.

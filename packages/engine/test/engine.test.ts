@@ -4,7 +4,6 @@ import { check, checkSnippet, computeScore, findComponentByName, findComponents,
 import { globMatcher, stripComments } from "../src/source.ts";
 
 const cfg = starterConfig;
-const ids = (code: string, file = "src/App.tsx") => checkSnippet(code, file, cfg).violations.map((v) => v.ruleId);
 const only = (code: string, rule: string, file = "src/App.tsx") =>
   checkSnippet(code, file, cfg).violations.filter((v) => v.ruleId === rule);
 

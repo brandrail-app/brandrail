@@ -1,0 +1,13 @@
+exit: 0
+--- stdout ---
+Page templates, built from your registry's components:
+- `list` — List page: A table of records with a create button, filters and search. The index page of any section (projects, orders, users).
+- `detail` — Detail page: One record: breadcrumb, title with status, actions, tabs for its sections and a delete confirmation.
+- `form` — Form page: Create or edit a record: grouped fields, validation messages, Cancel and Save, and a confirmation Toast.
+- `settings` — Settings page: Settings in tabbed sections, each a Card, with a danger zone that confirms before deleting.
+- `dashboard` — Dashboard: Key numbers in Cards, a time range, and a table of recent activity.
+- `sign-in` — Sign-in page: A centred sign-in form with email, password and an error message.
+
+Usage: brandrail template <name> [--framework react|angular|vue|html] [--out <folder>] [--force]
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)

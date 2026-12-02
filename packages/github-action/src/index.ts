@@ -83,6 +83,13 @@ function setOutput(name: string, value: string | number) {
 }
 
 async function run(): Promise<number> {
+  // Checked before anything else: a typo such as "80%" must fail the step, never silently turn the gate off.
+  const failBelow = env("BR_FAIL_BELOW");
+  const threshold = failBelow ? Number(failBelow) : undefined;
+  if (threshold !== undefined && !Number.isFinite(threshold)) {
+    throw new Error(`fail-below must be a number (for example 80), got ${JSON.stringify(failBelow)}.`);
+  }
+
   if (env("BR_API_URL")) process.env.BRANDRAIL_API_URL = env("BR_API_URL");
   const key = env("BR_API_KEY");
   const cwd = process.cwd();
@@ -101,7 +108,6 @@ async function run(): Promise<number> {
   if (pr && bool("BR_CHANGED_ONLY", true) && !onlyLines) console.log("::warning::Brandrail couldn't read the PR diff; checking all files.");
 
   const report: Report = check(files, resolved, { onlyLines });
-  const threshold = env("BR_FAIL_BELOW") ? Number(env("BR_FAIL_BELOW")) : undefined;
 
   console.log(formatGithubAnnotations(report));
   console.log(`Brand score ${report.score}/100 · ${report.counts.error} errors · ${report.counts.warning} warnings · ${report.counts.info} info · ${report.filesScanned} files`);

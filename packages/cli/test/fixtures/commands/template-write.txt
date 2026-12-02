@@ -1,0 +1,9 @@
+exit: 0
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+✔ List page (Plain HTML): pages/list-page.html, pages/list-page.css
+  · Import brandrail.tokens.css (from npx brandrail init) once at the app entry, so the layout and components get the Brand Kit's variables.
+  ! No component in your registry for: create, status-filter, owner-filter, results. Those spots have a comment saying what goes there.
+
+Next: rename the sample data and labels, then npx brandrail check pages

@@ -1,0 +1,16 @@
+exit: 0
+--- stdout ---
+
+src/Button.tsx
+  2:35     error   #123456 is not in the Brand Kit  no-hardcoded-color
+                   → Closest token is color.fg.default (#1f2328, ΔE 21.6): use var(--color-fg-default)
+
+src/Card.tsx
+  2:37     warning Hard-coded #ffffff matches the token color.canvas.default  no-hardcoded-color
+                   → Use var(--color-canvas-default) so it follows Brand Kit updates
+
+Brand score 82/100  · 1 errors · 1 warnings · 0 info
+2 files, 6 lines in <MS>ms · Brand Kit v1.2.0
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+Brand Kit: acme-app/brandrail.config.json v1.2.0

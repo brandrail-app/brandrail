@@ -1,0 +1,5 @@
+exit: 0
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+✔ removed the saved sign-in for http://127.0.0.1:9. Revoke the key in Dashboard → Connect → API keys if it may have leaked.

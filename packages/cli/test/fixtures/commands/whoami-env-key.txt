@@ -1,0 +1,5 @@
+exit: 0
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+Using BRANDRAIL_KEY from the environment (br_test_dumm…) against http://127.0.0.1:9.

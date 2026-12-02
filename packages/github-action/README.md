@@ -39,6 +39,9 @@ jobs:
 | `comment` | `true` | Post / update one PR comment |
 | `upload-snippets` | `false` | Include the offending source line in uploads |
 
+`fail-below` must be a number from 0 to 100. If you set a `fail-below` that isn't a number (such as `80%`), the step
+now fails with an error instead of silently running in advisory mode.
+
 Outputs: `score`, `errors`.
 
 Rebuild after changing the engine: `pnpm --filter @brandrail/github-action build` and commit `dist/`.

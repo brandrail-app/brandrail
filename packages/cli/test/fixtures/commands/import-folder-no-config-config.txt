@@ -1,0 +1,87 @@
+{
+  "$schema": "https://www.brandrail.com.au/schema/config.json",
+  "tokenVersion": "0.0.0-local",
+  "tokens": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$type": "color",
+          "$value": "#123456"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#abcdef"
+        }
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Button",
+      "importPath": "@brandrail/kit",
+      "replaces": [
+        "button",
+        "input[type=submit]",
+        "input[type=button]"
+      ],
+      "frameworks": {
+        "web-components": {
+          "importPath": "@brandrail/kit/elements",
+          "tag": "br-button"
+        }
+      }
+    },
+    {
+      "name": "InputText",
+      "importPath": "@brandrail/kit",
+      "replaces": [
+        "input"
+      ],
+      "aliases": [
+        "TextInput",
+        "TextField",
+        "Input"
+      ],
+      "frameworks": {
+        "web-components": {
+          "importPath": "@brandrail/kit/elements",
+          "tag": "br-input-text"
+        }
+      }
+    },
+    {
+      "name": "Dropdown",
+      "importPath": "@brandrail/kit",
+      "replaces": [
+        "select"
+      ],
+      "aliases": [
+        "Select"
+      ],
+      "frameworks": {
+        "web-components": {
+          "importPath": "@brandrail/kit/elements",
+          "tag": "br-dropdown"
+        }
+      }
+    },
+    {
+      "name": "InputTextArea",
+      "importPath": "@brandrail/kit",
+      "replaces": [
+        "textarea"
+      ],
+      "aliases": [
+        "Textarea"
+      ],
+      "frameworks": {
+        "web-components": {
+          "importPath": "@brandrail/kit/elements",
+          "tag": "br-input-text-area"
+        }
+      }
+    }
+  ],
+  "rules": {},
+  "ignore": []
+}

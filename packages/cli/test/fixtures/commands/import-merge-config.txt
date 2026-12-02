@@ -1,0 +1,45 @@
+{
+  "org": "Acme",
+  "tokenVersion": "1.2.0",
+  "tokens": {
+    "color": {
+      "brand": {
+        "primary": {
+          "$type": "color",
+          "$value": "#123456"
+        },
+        "secondary": {
+          "$type": "color",
+          "$value": "#abcdef"
+        }
+      },
+      "fg": {
+        "default": {
+          "$type": "color",
+          "$value": "#1f2328"
+        }
+      },
+      "canvas": {
+        "default": {
+          "$type": "color",
+          "$value": "#ffffff"
+        }
+      }
+    },
+    "space": {
+      "unit": {
+        "$type": "dimension",
+        "$value": "8px"
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Button",
+      "importPath": "@acme/ui",
+      "replaces": [
+        "button"
+      ]
+    }
+  ]
+}

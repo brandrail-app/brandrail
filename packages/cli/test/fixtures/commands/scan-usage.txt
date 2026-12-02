@@ -1,0 +1,5 @@
+exit: 2
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+brandrail: Usage: brandrail scan <url> [--pages 3] [--storage-state auth.json] [--upload]

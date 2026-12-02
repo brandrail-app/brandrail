@@ -1,0 +1,35 @@
+exit: 0
+--- stdout ---
+{
+  "engineVersion": "<VERSION>",
+  "tokenVersion": "1.2.0",
+  "score": 86,
+  "counts": {
+    "error": 1,
+    "warning": 0,
+    "info": 0
+  },
+  "filesScanned": 1,
+  "linesScanned": 1,
+  "violations": [
+    {
+      "ruleId": "no-hardcoded-color",
+      "severity": "error",
+      "file": "src/Card.tsx",
+      "line": 2,
+      "column": 37,
+      "message": "#abcdef is not in the Brand Kit",
+      "suggestion": "Closest token is color.canvas.default (#ffffff, ΔE 28.1): use var(--color-canvas-default)",
+      "snippet": "return <div style={{ background: \"#abcdef\" }}>Globex</div>;"
+    }
+  ],
+  "byRule": [
+    {
+      "ruleId": "no-hardcoded-color",
+      "count": 1
+    }
+  ],
+  "durationMs": "<MS>"
+}
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)

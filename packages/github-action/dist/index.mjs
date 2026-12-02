@@ -1544,7 +1544,7 @@ function makeIgnore(globs) {
 }
 
 // ../engine/src/check.ts
-var ENGINE_VERSION = "0.10.6";
+var ENGINE_VERSION = "0.11.0";
 var WEIGHT = { error: 4, warning: 1.5, info: 0.25 };
 function computeScore(counts, lines) {
   const penalty = counts.error * WEIGHT.error + counts.warning * WEIGHT.warning + counts.info * WEIGHT.info;
@@ -2158,6 +2158,11 @@ function setOutput(name, value) {
 `);
 }
 async function run() {
+  const failBelow = env("BR_FAIL_BELOW");
+  const threshold = failBelow ? Number(failBelow) : void 0;
+  if (threshold !== void 0 && !Number.isFinite(threshold)) {
+    throw new Error(`fail-below must be a number (for example 80), got ${JSON.stringify(failBelow)}.`);
+  }
   if (env("BR_API_URL")) process.env.BRANDRAIL_API_URL = env("BR_API_URL");
   const key = env("BR_API_KEY");
   const cwd = process.cwd();
@@ -2173,7 +2178,6 @@ async function run() {
   const onlyLines = pr && bool("BR_CHANGED_ONLY", true) ? prChangedLines(pr.base.sha) ?? void 0 : void 0;
   if (pr && bool("BR_CHANGED_ONLY", true) && !onlyLines) console.log("::warning::Brandrail couldn't read the PR diff; checking all files.");
   const report = check(files, resolved, { onlyLines });
-  const threshold = env("BR_FAIL_BELOW") ? Number(env("BR_FAIL_BELOW")) : void 0;
   console.log(formatGithubAnnotations(report));
   console.log(`Brand score ${report.score}/100 \xB7 ${report.counts.error} errors \xB7 ${report.counts.warning} warnings \xB7 ${report.counts.info} info \xB7 ${report.filesScanned} files`);
   setOutput("score", report.score);

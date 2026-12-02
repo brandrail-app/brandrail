@@ -1,0 +1,5 @@
+exit: 1
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+Connected to Acme at http://127.0.0.1:9 with key br_test_dumm… (expired: run brandrail connect).

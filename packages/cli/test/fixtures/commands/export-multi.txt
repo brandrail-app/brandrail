@@ -1,0 +1,8 @@
+exit: 0
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+✔ DTCG JSON: out/json/tokens.json
+  · Feed it to Style Dictionary, Tokens Studio or any DTCG tool.
+✔ Tailwind v4: out/tailwind/brandrail-theme.css
+  · Import it after brandrail.tokens.css in the stylesheet that loads Tailwind v4.

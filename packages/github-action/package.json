@@ -5,8 +5,10 @@
   "description": "Brandrail GitHub Action. dist/ is committed so the action runs without an install step.",
   "type": "module",
   "scripts": {
-    "build": "esbuild src/index.ts --bundle --platform=node --target=node18 --format=esm --outfile=dist/index.mjs",
-    "typecheck": "tsc --noEmit"
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node20 --format=esm --outfile=dist/index.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node --test test/*.test.ts"
   },
   "devDependencies": {
     "@brandrail/engine": "workspace:*",

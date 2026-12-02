@@ -1,0 +1,6 @@
+exit: 2
+--- stdout ---
+--- stderr ---
+brandrail: using http://127.0.0.1:9 instead of https://www.brandrail.com.au (BRANDRAIL_API_URL)
+✔ wrote brandrail.config.json (starter tokens — edit them or use --from-api)
+brandrail: Unknown --framework "bogus". Use one of: react, angular, vue, svelte, solid, web-components, html.

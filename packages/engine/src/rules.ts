@@ -1,5 +1,5 @@
 import { deltaE, parseColor, rgbToLab } from "./color.ts";
-import { isGenericFont, nearest, normalizeFontFamily, type ResolvedConfig } from "./config.ts";
+import { isGenericFont, normalizeFontFamily, type ResolvedConfig } from "./config.ts";
 import { FRAMEWORK_LABEL, resolveUsage, type ResolvedUsage } from "./frameworks.ts";
 import { componentForConcept, findLegacyUsages, LIBRARY_LABEL } from "./migrate.ts";
 import type { FileKind } from "./source.ts";

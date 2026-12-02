@@ -1,0 +1,12 @@
+no-hardcoded-color           error    Colours must come from Brand Kit tokens, not hex / rgb / hsl literals.
+no-raw-palette-class         warning  Use semantic token classes (bg-primary, text-muted) instead of Tailwind's default palette.
+prefer-official-component    error    Use the design system component instead of a raw HTML element.
+forbidden-import             error    Only the design system's component library may be imported.
+spacing-scale                warning  Padding, margin and gap must use the spacing scale.
+font-family                  warning  Only the Brand Kit's font families may be used.
+radius-scale                 info     Border radius must use the radius tokens.
+img-alt                      warning  Every <img> needs an alt attribute (empty for decorative images).
+component-props              error    Design system components only accept their documented props, and required props must be passed.
+legacy-library               warning  Pieces of Material, MUI, Bootstrap, Ant Design, Chakra or PrimeNG that a design system component replaces. The count is the migration still to do.
+deprecated-token             warning  Tokens the design system is retiring. They still work until their removal date; switch to the replacement.
+deprecated-component         warning  Components the design system is retiring. They still work until their removal date; switch to the replacement.
